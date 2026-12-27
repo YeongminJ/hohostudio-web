@@ -668,15 +668,18 @@ a.featured-product-link:hover .cta-secondary {
   display: block;
 }
 .home-v2 .icon-collage .icon-tile:nth-child(1) {
-  grid-column: 1 / span 2;
-  justify-self: center;
+  grid-column: 1;
   transform: rotate(-3deg);
 }
 .home-v2 .icon-collage .icon-tile:nth-child(2) {
-  grid-column: 1;
+  grid-column: 2;
   transform: rotate(3deg);
 }
 .home-v2 .icon-collage .icon-tile:nth-child(3) {
+  grid-column: 1;
+  transform: rotate(2deg);
+}
+.home-v2 .icon-collage .icon-tile:nth-child(4) {
   grid-column: 2;
   transform: rotate(-2deg);
 }
